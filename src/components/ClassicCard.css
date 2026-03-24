@@ -1,0 +1,31 @@
+.classic-card {
+  background: #fff;
+  border: 1px solid #ccc;
+  padding: 12px;
+  margin-bottom: 12px;
+}
+
+.classic-card .label {
+  display: block;
+  font-size: 0.75rem;
+  color: #333;
+  margin-bottom: 8px;
+}
+
+.classic-card h2 {
+  margin: 0;
+  color: #222;
+}
+
+.classic-card p {
+  margin: 8px 0;
+  color: #444;
+}
+
+.classic-card button {
+  margin-top: 8px;
+  border: 1px solid #999;
+  background: #f0f0f0;
+  color: #222;
+  padding: 6px 10px;
+}
