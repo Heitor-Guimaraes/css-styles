@@ -1,6 +1,6 @@
 .classic-card {
-  background: #fff;
-  border: 1px solid #ccc;
+  background: #eaf4ff;
+  border: 1px solid #9ec5ff;
   padding: 12px;
   margin-bottom: 12px;
 }
@@ -8,24 +8,24 @@
 .classic-card .label {
   display: block;
   font-size: 12px;
-  color: #333;
+  color: #134b9b;
   margin-bottom: 8px;
 }
 
 .classic-card h2 {
   margin: 0;
-  color: #222;
+  color: #0f3f84;
 }
 
 .classic-card p {
   margin: 8px 0;
-  color: #444;
+  color: #1b4f96;
 }
 
 .classic-card button {
   margin-top: 8px;
-  border: 1px solid #999;
-  background: #f0f0f0;
-  color: #222;
+  border: 1px solid #2f6ec9;
+  background: #2f6ec9;
+  color: #fff;
   padding: 6px 10px;
 }
