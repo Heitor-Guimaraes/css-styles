@@ -1,20 +1,20 @@
 const neonStyles = {
   card: {
     borderRadius: '8px',
-    padding: '1rem',
+    padding: '16px',
     background: '#ffffff',
     border: '1px solid #cccccc',
     color: '#222',
     display: 'flex',
     flexDirection: 'column',
-    gap: '0.5rem'
+    gap: '8px'
   },
   tag: {
     display: 'inline-block',
-    fontSize: '0.74rem',
+    fontSize: '12px',
     color: '#333',
     background: '#eeeeee',
-    padding: '0.2rem 0.4rem',
+    padding: '3.2px 6.4px',
     borderRadius: '4px'
   },
   title: {
@@ -31,7 +31,7 @@ const neonStyles = {
     alignSelf: 'flex-start',
     border: '1px solid #999',
     borderRadius: '4px',
-    padding: '0.4rem 0.7rem',
+    padding: '6.4px 11.2px',
     background: '#f0f0f0',
     color: '#222',
     cursor: 'pointer'
